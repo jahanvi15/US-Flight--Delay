@@ -9,7 +9,7 @@ We use every 2025 US domestic flight record from the Bureau of Transportation
 Statistics (BTS), **7,001,619 flights**, to show where, when and why flights
 are delayed, and whether a late aircraft passes its delay on to its next flights.
 
-**Live dashboard:** _link added after deployment on Streamlit Community Cloud_
+**Live dashboard:** https://us-flight--delay-analysis.streamlit.app
 
 ## Main question
 

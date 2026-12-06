@@ -76,12 +76,7 @@ Every push runs [`.github/workflows/dashboard-check.yml`](.github/workflows/dash
 which installs the exact package versions and loads all five dashboard pages on
 the real 2025 data. A red badge at the top means a page failed to load.
 
-## Deploying on Streamlit Community Cloud
 
-1. Sign in at https://share.streamlit.io with this GitHub account.
-2. Create app → repository `jahanvi15/US-Flight--Delay`, branch `main`,
-   main file `04_Streamlit_Dashboard/FlightDelay_Streamlit_2025/streamlit_app.py`.
-3. Under Advanced settings choose **Python 3.13**, then Deploy.
 
 With all 12 months selected the app uses roughly 0.6–1 GB of memory.
 

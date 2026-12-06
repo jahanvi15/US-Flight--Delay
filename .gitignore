@@ -1,0 +1,21 @@
+# Raw and cleaned BTS files are too large for GitHub (see README: Data)
+raw_data/
+*.zip
+BTS_2025_Cleaned*.csv.gz
+*_2025.csv
+BTS 2025 Data/
+
+# Python, Jupyter and editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.virtual_documents/
+.jupyter/
+.Rhistory
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Local Streamlit secrets, if ever added
+.streamlit/secrets.toml

@@ -1,0 +1,13 @@
+{
+  "month": 1,
+  "source_member": "BTS 2025 Data/JAN 2025.csv",
+  "raw_flights": 539747,
+  "cube_rows": 132639,
+  "sample_rows": 13057,
+  "aircraft_example_rows": 16268,
+  "late15": 98130,
+  "eligible": 522269,
+  "cancelled": 16312,
+  "diverted": 1166,
+  "severe60": 50723
+}

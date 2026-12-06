@@ -1,0 +1,13 @@
+{
+  "source": "BTS 2025 reporting carrier on-time data; user-provided files",
+  "months": 12,
+  "raw_flights": 7001619,
+  "cube_rows": 1603912,
+  "sample_rows": 171986,
+  "aircraft_example_rows": 162014,
+  "late15": 1534638,
+  "eligible": 6879484,
+  "cancelled": 102876,
+  "diverted": 19258,
+  "severe60": 684688
+}

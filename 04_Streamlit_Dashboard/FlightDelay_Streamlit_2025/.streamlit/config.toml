@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#147FD6"
+backgroundColor = "#F4F9FF"
+secondaryBackgroundColor = "#E7F4FF"
+textColor = "#19395D"
+font = "sans serif"
+# Soft blue table headers; existing alternating row colors are preserved.
+dataframeHeaderBackgroundColor = "#DCEBFA"
+dataframeHeaderTextColor = "#234160"
+
+[client]
+showErrorDetails = "type"  # visitors see the error type only, not full tracebacks
+
+[server]
+maxUploadSize = 250

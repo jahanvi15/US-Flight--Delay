@@ -1,0 +1,6 @@
+severity,completed_flights,share_of_eligible_arrivals_pct
+Under 15 min late / early,5344846,77.69
+15–59 min late,972084,14.13
+60–119 min late,331282,4.82
+120–239 min late,171163,2.49
+240+ min late,60109,0.87

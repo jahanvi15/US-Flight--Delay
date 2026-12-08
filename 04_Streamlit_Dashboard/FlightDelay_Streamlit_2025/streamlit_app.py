@@ -48,8 +48,28 @@ nav=st.navigation(PAGES,position='top')
 opts=lookup()
 
 def reset_filters():
-    for key in ('fl_custom_months','fl_months','fl_carriers','fl_origin','fl_dest','fl_windows','fl_all_year'):
-        st.session_state.pop(key,None)
+    """Reset sidebar widgets and the applied data filter in a single click.
+
+    Deleting a widget's session-state key may reset the filtered charts while
+    leaving the old selection visible in Streamlit's browser controls. Assign
+    explicit defaults in the button callback instead, before widgets rerender.
+    """
+    st.session_state['fl_all_year'] = True
+    st.session_state['fl_months'] = [1]   # Default if the month picker is later enabled.
+    st.session_state['fl_carriers'] = []
+    st.session_state['fl_origin'] = 'All'
+    st.session_state['fl_dest'] = 'All'
+    st.session_state['fl_windows'] = []
+    st.session_state.pop('fl_custom_months', None)  # Legacy month filter key.
+
+    # Keep the data selection consistent with what the controls now display.
+    st.session_state['flt'] = {
+        'months': tuple(range(1, 13)),
+        'airlines': (),
+        'origin': 'All',
+        'dest': 'All',
+        'windows': (),
+    }
 
 with st.sidebar:
     sidebar_logo()
